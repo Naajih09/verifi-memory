@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verifi Memory — Agents that remember your business</title>
+<meta name="description" content="Three AI agents share one governed business memory: sales, books and audit. Every decision shows its evidence. Built for Nigerian SMEs.">
+<link rel="stylesheet" href="/styles.css"><link rel="manifest" href="/manifest.webmanifest"></head>
+<body>
+<header><div class="brand">◈ Verifi Memory</div><span id="mekoStatus" class="pill">Memory: local</span></header>
+<main>
+<section class="hero"><h1>Your business agents.<br>One shared memory.</h1>
+<p>Sales, Books and Audit agents learn from the same governed memory — so a sale recorded once is remembered by all, and every decision can answer <b>“why?”</b> in seconds.</p>
+<div class="stats"><div><b id="stSales">₦0</b><span>Sales remembered</span></div><div><b id="stProfit">₦0</b><span>Profit known</span></div><div><b id="stDebt">₦0</b><span>Still owed</span></div><div><b id="stMem">0</b><span>Memories shared</span></div></div></section>
+
+<section class="card"><h2>Tell your agents</h2>
+<label for="input">Sale, expense, payment or debt — English, Pidgin or Hausa</label>
+<textarea id="input" rows="3" placeholder="e.g. Sold 2 bags of rice to Amina for 84000, she paid 50000, balance later"></textarea>
+<div class="row"><button id="addBtn" class="primary">Record &amp; share memory</button><button id="seedBtn">Load sample shop</button></div>
+<div class="chips">
+<button data-ex="Sold 3 cartons of noodles to Musa for 46500, paid full">Sale paid full</button>
+<button data-ex="Na so: I buy stock for 120000 today">Pidgin expense</button>
+<button data-ex="Amina paid 20000 balance for rice">Debt payment</button>
+<button data-ex="Sold 2 bags of rice to Amina for 84000, she paid 50000">Part payment</button>
+</div><p id="msg" role="status"></p></section>
+
+<section><h2>Agents at work</h2><div id="agents" class="agents"></div></section>
+
+<section class="card"><h2>Ask the memory</h2>
+<label for="q">Question</label><div class="row"><input id="q" placeholder="Who owes me? What is my profit? Why was that flagged?"><button id="askBtn" class="primary">Ask</button></div>
+<div id="answer" class="answer">Ask anything — answers cite the exact memories used.</div></section>
+
+<section class="card"><h2>Shared memory &amp; decision traces</h2>
+<label for="search">Search memory</label><input id="search" placeholder="Amina, rice, expense…">
+<div id="timeline"></div>
+<div class="row"><button id="exportBtn">Export proof pack (JSON)</button><button id="clearBtn" class="danger">Clear my data</button></div></section>
+
+<section class="card"><h2>Connect Meko (ContextCon)</h2>
+<p>Live shared memory runs through Meko's MCP endpoint when you add your key. Without a key, this demo uses governed local memory with the same datapack model — nothing is faked as synced.</p>
+<label for="mekoKey">Meko API key</label><input id="mekoKey" type="password" autocomplete="off" placeholder="mko_tkn_…">
+<label for="mekoPack">Datapack ID or name</label><input id="mekoPack" placeholder="verifi-memory">
+<div class="row"><button id="mekoBtn" class="primary">Test Meko connection</button></div><p id="mekoMsg" role="status"></p></section>
+
+<footer>Verifi Memory by NaajihBiz · Proof, not promises · <a href="/agent-network.json">Agent network JSON</a> · <a href="/runtime.js">Browser runtime</a></footer>
+</main>
+<script src="/runtime.js"></script><script src="/app.js"></script>
+</body></html>

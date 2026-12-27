@@ -1,0 +1,18 @@
+{
+  "name": "verifi-memory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Verifi Memory — Sales, Books and Audit agents sharing governed SME memory on Meko for ContextCon",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {"node": ">=20"}
+}

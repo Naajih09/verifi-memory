@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f3ec;color:#14201a}
+header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#052e22;color:#fff;z-index:5}
+.brand{font-weight:800;font-size:20px}.pill{background:#0a7c5c;padding:5px 10px;border-radius:999px;font-size:12px}
+main{max-width:880px;margin:auto;padding:18px 14px 40px}.hero h1{font-size:clamp(32px,8vw,54px);line-height:1.05;margin:18px 0 10px;color:#052e22}
+.hero p{font-size:18px;line-height:1.55;color:#3d4a43}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:20px 0}
+.stats div,.card,.agent{background:#fff;border:1px solid #e3ddd0;border-radius:18px;padding:16px;box-shadow:0 4px 18px rgba(5,46,34,.06)}
+.stats b{display:block;font-size:24px;color:#0a7c5c}.stats span{font-size:13px;color:#667}
+.card{margin:16px 0}h2{margin:4px 0 12px;color:#052e22}label{display:block;font-weight:650;margin:10px 0 6px}
+textarea,input{width:100%;padding:13px;border:1.5px solid #cfc8b8;border-radius:12px;font-size:16px;background:#fffdf8}
+button{padding:13px 16px;border-radius:12px;border:1.5px solid #052e22;background:#fff;font-weight:700;font-size:15px;cursor:pointer;min-height:48px}
+button:active{transform:scale(.98)}.primary{background:#0a7c5c;color:#fff;border-color:#0a7c5c}.danger{color:#b3261e;border-color:#b3261e}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.row input{flex:1}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips button{padding:8px 12px;min-height:40px;font-size:13px;border-radius:999px}
+.agents{display:grid;gap:10px}.agent h3{margin:0 0 6px}.agent p{margin:4px 0;line-height:1.5;color:#3d4a43}
+.tag{display:inline-block;background:#e7f4ee;color:#065f46;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.flag{background:#fdecea;color:#b3261e}.answer{background:#052e22;color:#eafff5;padding:16px;border-radius:14px;line-height:1.6;margin-top:12px;white-space:pre-wrap}
+.mem{border-left:4px solid #0a7c5c;padding:10px 12px;margin:10px 0;background:#fffdf8;border-radius:0 12px 12px 0}
+.mem small{color:#667}.trace{font-size:13px;color:#475569;background:#f1f5f2;padding:8px;border-radius:8px;margin-top:6px;line-height:1.5}
+footer{color:#667;text-align:center;padding:24px 8px;line-height:1.7}a{color:#0a7c5c}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.agents{grid-template-columns:repeat(3,1fr)}}
