@@ -1,9 +1,31 @@
 # Verifi Memory
 
-**Three agents. One governed memory. Every naira traced.**
+**One governed-memory engine, two applications. Every decision traced.**
 
-Built by **Naajih Siraj (Kaduna, Nigeria)** for **ContextCon: Remember Everything**
-(Yugabyte / Meko, hosted on HackerEarth — submissions due 17 Jan 2027, $10,000 prize pool).
+Built by **Naajih Siraj (Kaduna, Nigeria)**. Three agents never talk directly —
+they read/write one shared, governed memory, and every action records **why**,
+the **evidence memory IDs**, and the **alternatives rejected**.
+
+## 1. Verifi Draft Memory — Cloud9 × JetBrains (Category 2, LoL) → `/cloud9`
+
+**Scout, Draft and Audit agents. Every ban explained, every Fearless repeat blocked.**
+
+A Modular Draft Organizer (Fearless-ready) for League of Legends coaches,
+for **Cloud9 x JetBrains: Sky's The Limit** (Devpost, submissions due
+12 Jan 2027 11:00 PT / 20:00 WAT, $25,000 pool):
+
+- **Scout** publishes opponent comfort tendencies (with sample size) + macro context; cannot touch the board.
+- **Draft** scores bans (comfort×0.7 + patch power×0.3) and picks (power + open role/engage/frontline/damage needs) with the maths shown; Fearless-locked/banned/picked champions are never recommended.
+- **Audit** blocks illegal Fearless repeats without changing the board and flags comp holes; cannot change picks.
+
+Presets: Game 1 comfort ban · Game 3 Fearless squeeze (20 locked) · Game 5 illegal repeat (blocked).
+Honest data status: scouting numbers are a **labelled synthetic sample (n=20)** — GRID data is optional
+for Category 2 and drops into the same `SAMPLE_SCOUTING` shape. Champion names nominative only;
+no Riot artwork/assets; not affiliated with Riot Games or Cloud9.
+Engine: `lib/draft.mjs` · UI: `app/cloud9/page.js` · Pack: `docs/CLOUD9-SUBMISSION.md` · Video script: `docs/CLOUD9-DEMO-SCRIPT.md` · Bonus story: `AI_SHOWCASE.md`.
+JetBrains tool use + `.idea`/`.junie` evidence: see checklist in `docs/CLOUD9-SUBMISSION.md` (filled truthfully by the entrant).
+
+## 2. Verifi Memory for SMEs — ContextCon → `/`
 
 ## The problem
 A small shop's sales, books and fraud checks usually live in three heads (or three
@@ -45,7 +67,7 @@ Books holds it, no double-counted money).
 ## Run locally
 ```bash
 npm install
-npm test          # 4 engine tests: normal / discount / duplicate / governance
+npm test          # 9 tests: 4 SME engine + 5 draft (comfort ban / Fearless / blocked repeat / comp audit)
 npm run build && npm start
 # optional live Meko:
 cp .env.example .env.local   # fill MEKO_API_KEY + MEKO_DATAPACK_ID, restart
@@ -65,3 +87,6 @@ no real customer money.
 ## Docs
 - `docs/DEMO-SCRIPT.md` — under-5-minute demo video script
 - `docs/SUBMISSION.md` — HackerEarth submission pack (paste-ready)
+- `docs/CLOUD9-SUBMISSION.md` — Devpost submission pack + JetBrains-evidence checklist
+- `docs/CLOUD9-DEMO-SCRIPT.md` — under-3-minute demo video script
+- `AI_SHOWCASE.md` — bonus-prize AI workflow story (fill truthfully)
